@@ -1,0 +1,121 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: #fff;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font-size: 2.2em;
+  font-weight: 700;
+  margin-top: 30px;
+  color: #fff;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+}
+
+h2 {
+  font-weight: 600;
+  margin-top: 20px;
+  color: #f9f9f9;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.1);
+  margin: 30px auto;
+  padding: 25px;
+  width: 80%;
+  max-width: 500px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+input, select, button {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+}
+
+input, select {
+  color: #333;
+}
+
+button {
+  background-color: #ff9800;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #ffa733;
+  transform: scale(1.05);
+}
+
+a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  border: 2px solid white;
+  padding: 10px 20px;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+a:hover {
+  background-color: white;
+  color: #0072ff;
+}
+
+table {
+  margin: auto;
+  width: 90%;
+  background: rgba(255,255,255,0.15);
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  color: #fff;
+}
+
+th {
+  background-color: rgba(0,0,0,0.3);
+  font-weight: 700;
+}
+
+#status {
+  margin-top: 20px;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.order-card {
+  background: #fff;
+  border: 2px solid #ddd;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+.status {
+  padding: 3px 6px;
+  border-radius: 5px;
+}
+.status.pending {
+  background: orange;
+  color: white;
+}
+.status.completed {
+  background: green;
+  color: white;
+}
+
